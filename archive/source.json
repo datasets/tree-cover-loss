@@ -1,0 +1,8 @@
+{
+  "dataset": "gadm__tcl__iso_change",
+  "version": "v20260424",
+  "queries": {
+    "loss.csv": "select iso, umd_tree_cover_loss__year, sum(umd_tree_cover_loss__ha) as loss_ha, sum(umd_tree_cover_loss_from_fires__ha) as fire_loss_ha, sum(\"gfw_full_extent_gross_emissions__Mg_CO2e\") as emissions_mg_co2e from data where umd_tree_cover_density_2000__threshold = 30 group by iso, umd_tree_cover_loss__year order by iso, umd_tree_cover_loss__year",
+    "primary.csv": "select iso, umd_tree_cover_loss__year, sum(umd_tree_cover_loss__ha) as primary_loss_ha from data where umd_tree_cover_density_2000__threshold = 30 and is__umd_regional_primary_forest_2001 = 'true' group by iso, umd_tree_cover_loss__year order by iso, umd_tree_cover_loss__year"
+  }
+}
