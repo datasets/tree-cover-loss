@@ -1,4 +1,4 @@
-Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the world lost about 30 million hectares of tree cover in all, as it did in 2016. Loss of humid tropical primary forest, mature rainforest that had not been cleared before, also hit a record 6.7 million hectares in 2024. This dataset has satellite-measured tree cover loss for every country, each year from 2001 to 2025, with the loss caused by fires, the loss of humid tropical primary forest and the greenhouse gas emissions it caused, from Global Forest Watch and the University of Maryland.
+Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the world lost about 30 million hectares of tree cover in all, as it did in 2016. Loss of humid tropical primary forest, mature rainforest that had not been cleared before, also hit a record 6.7 million hectares in 2024. This dataset has satellite-measured tree cover loss for every country, each year from 2001 to 2025, with the loss caused by fires, the loss of humid tropical primary forest and the greenhouse gas emissions from all tree cover loss, from Global Forest Watch and the University of Maryland.
 
 ## What stands out
 
@@ -15,6 +15,7 @@ Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the
 
 - **Loss is not deforestation.** Tree cover loss counts any removal or death of trees taller than 5 metres, from logging, plantation harvests, fire, disease or storms; some of it grows back. Tree cover gain is not netted off.
 - **Method change in 2011.** The 2011-2025 data were produced with an updated method, so comparisons with 2001-2010 need caution.
+- **Primary forest loss: start from 2002.** Primary forest is mapped as it stood in 2001, so the 2001 figure (1 million hectares) is too low to compare with later years; the [World Resources Institute](https://gfr.wri.org/forest-extent-indicators/primary-forest-loss) reports the series from 2002.
 - **30% canopy threshold.** Loss is counted where tree canopy covered at least 30% in 2000, Global Forest Watch's default.
 - **Accuracy varies.** The original study estimated 13% false positives and 12% false negatives overall, with lower accuracy in smallholder landscapes such as sub-Saharan Africa; loss can be dated to the year before or after, so multi-year averages are safer.
 

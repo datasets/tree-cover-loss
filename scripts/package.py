@@ -6,13 +6,13 @@ F = lambda name, type_, desc, **kw: {"name": name, "type": type_, "description":
 MEAS = [
     F("loss_ha", "integer", "Tree cover loss, hectares: removal or death of trees taller than 5 m where canopy cover in 2000 was 30% or more (forest or plantation, any cause)."),
     F("fire_loss_ha", "integer", "Of which loss caused by fire (stand-replacing fires), hectares."),
-    F("primary_forest_loss_ha", "integer", "Loss of humid tropical primary forest (mature natural forest as mapped in 2001), hectares; 0 outside the humid tropics."),
+    F("primary_forest_loss_ha", "integer", "Loss of humid tropical primary forest (mature natural forest as mapped in 2001), hectares; 0 outside the humid tropics. Use from 2002: the 2001 figure is too low to compare."),
     F("emissions_t_co2e", "integer", "Gross greenhouse gas emissions from the loss, tonnes of CO2 equivalent (GFW's full-extent estimate)."),
 ]
 pkg = {
     "name": "tree-cover-loss",
     "title": "Tree Cover Loss by Country since 2001",
-    "description": "Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the world lost about 30 million hectares in all, as in 2016, and humid tropical primary forest loss also hit a record 6.7 million hectares. Satellite-measured tree cover loss for every country, each year from 2001 to 2025, with loss from fires, loss of humid tropical primary forest and the emissions it caused, from Global Forest Watch (University of Maryland). Updated monthly.",
+    "description": "Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the world lost about 30 million hectares in all, as in 2016, and humid tropical primary forest loss also hit a record 6.7 million hectares. Satellite-measured tree cover loss for every country, each year from 2001 to 2025, with loss from fires, loss of humid tropical primary forest and the emissions from all tree cover loss, from Global Forest Watch (University of Maryland). Updated monthly.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [
