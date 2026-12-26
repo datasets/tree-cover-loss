@@ -43,7 +43,7 @@ pkg = {
     "views": [{
         "name": "global-loss",
         "title": "Fires caused a record 13.5 million hectares of tree cover loss in 2024",
-        "description": "World tree cover loss each year, million hectares, 2001 to 2025: all causes (black) and loss caused by fires (orange). About 30 million hectares were lost in both 2016 and 2024; fires caused a record 13.5 million in 2024. The 2011-2025 data use an updated method, so compare with 2001-2010 with caution.",
+        "description": "World tree cover loss each year, million hectares, since 2001: all causes (black) and loss caused by fires (orange). About 30 million hectares were lost in both 2016 and 2024; fires caused a record 13.5 million in 2024. The 2011-2025 data use an updated method, so compare with 2001-2010 with caution.",
         "resourceName": "global",
         "specType": "plot",
         "spec": {
