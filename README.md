@@ -2,7 +2,7 @@ Fires caused a record 13.5 million hectares of tree cover loss in 2024, when the
 
 ## What stands out
 
-- **More loss, more fire.** The world lost on average 21 million hectares a year in 2011-2015 and 26 million in 2021-2025; loss from fires went from 6 million to 10 million a year.
+- **More loss, more fire.** The world lost on average 21 million hectares a year in 2011-2015, 27 million in 2016-2020 and 26 million in 2021-2025. Loss from fires kept rising, from 6 million to 8 million to 10 million a year.
 - **A record year for rainforest.** 6.7 million hectares of humid tropical primary forest were lost in 2024, ahead of 6.1 million in 2016; Brazil (2.8 million) and Bolivia (1.5 million) lost the most, about two-thirds of it to fire. In 2025 it fell back to 4.3 million.
 - **Five countries account for more than half.** Since 2001 Russia lost 92 million hectares, Brazil 76 million, Canada 69 million, the United States 51 million and Indonesia 33 million, of 543 million worldwide.
 
